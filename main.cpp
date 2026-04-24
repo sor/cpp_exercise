@@ -33,8 +33,7 @@ int main() {
 
 	// --- 4 ---
 	std::vector<PhysicsEntity*> enemies;
-	int result = buildEntityList(8, 100, &enemies);
-	(void)result;
+	buildEntityList(8, 100, &enemies);
 
 	// --- 5 ---
 	if (a->empty()) {

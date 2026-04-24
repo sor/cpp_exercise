@@ -75,14 +75,13 @@ PhysicsEntity* createEntity(int id, const char* name, int health, float mass) {
 	return new PhysicsEntity(id, name, health, mass);
 }
 
-int buildEntityList(int count, int idOffset, vector<PhysicsEntity*>* out) {
-	if (out == NULL) return -1;
+void buildEntityList(int count, int idOffset, vector<PhysicsEntity*>* out) {
+	if (out == NULL) throw -1;
 	for (int i = 0; i < count; i++) {
 		char nameBuf[32];
 		snprintf(nameBuf, sizeof(nameBuf), "Entity_%d", idOffset + i);
 		out->push_back(new PhysicsEntity(idOffset + i, nameBuf, 100, 60.0f));
 	}
-	return 0;
 }
 
 void setMode(int mode) {

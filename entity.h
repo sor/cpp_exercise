@@ -61,6 +61,6 @@ PhysicsEntity* createEntity(int id, const char* name, int health, float mass);
 // Builds a list of 'count' entities with sequential ids starting at idOffset.
 // TODO: what are the drawbacks of this signature?
 //       How would you modernise it, and what else in the design would need to change?
-int buildEntityList(int count, int idOffset, std::vector<PhysicsEntity*>* out);
+void buildEntityList(int count, int idOffset, std::vector<PhysicsEntity*>* out);
 
 void setMode(int mode);
